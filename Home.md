@@ -51,9 +51,9 @@ This covers our motivation for choosing MVVM-C.
 
 <table>
   <tr>
-    <td>Player filtering 1</td>
-    <td>Player filtering 2</td>
-    <td>Player filtering 3</td>
+    <td>Filter Nationality</td>
+    <td>Filter Positions</td>
+    <td>Filtering results</td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters01.png" width=270 height=584></td>
@@ -72,8 +72,8 @@ This covers our motivation for choosing MVVM-C.
     <td>Search 2</td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search02.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_01.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_02.png" width=270 height=584></td>
   </tr>
  </table>
 
@@ -135,6 +135,6 @@ This entire process of Testing & Screenshot and Doc generating & Uploading is st
 $ fastlane pr_release
 ```
 
-![CI Pipeline](https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/ci_pipeline.png)
+![CI Pipeline](https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/ci_pipeline.jpg)
 
 *NOTE: the gray commit is created on the developer's computer, the yellow ones are created by a Travis CI worker*
