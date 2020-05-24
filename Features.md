@@ -14,9 +14,9 @@
     <td>Discover Players</td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player02.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover01.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player01.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player02.png" width=216 height=465></td>
   </tr>
  </table>
 
