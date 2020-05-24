@@ -1,5 +1,3 @@
-# Architecture
-
 When it comes to choosing the architecture for an iOS application, these are the usual suspects:
 * [MVC](https://developer.apple.com/library/archive/documentation/General/Conceptual/DevPedia-CocoaCore/MVC.html) (Model View Controller)
 * [MVVM](https://www.objc.io/issues/13-architecture/mvvm/) (Model View ViewModel)
