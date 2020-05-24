@@ -1,3 +1,4 @@
+# Application Screens
 ## Discover
 
 * **Teams**: the screen where the user can choose a competition/league and browse through the Clubs/Teams
@@ -73,7 +74,7 @@ These are the original hand-drawn mocks:
 
 ![iOS Mocks](https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/design_mocks.png)
 
-## Implemented User Stories
+# Implemented User Stories
 
 * As a user, I want to browse different FIFA teams.
 * As a user, I want to customize teams browsing by choosing a league/competition.
