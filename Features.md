@@ -10,8 +10,8 @@
 <table>
   <tr>
     <td>Discover Teams</td>
-    <td>Discover Players</td>
-    <td>Discover Players</td>
+    <td>Default Discover Players</td>
+    <td>Discover Players - filtered</td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover01.png" width=216 height=465></td>
@@ -27,9 +27,9 @@
     <td>Filtering results</td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters02.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters03.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters01.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters02.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/discover_player_filters03.png" width=216 height=465></td>
   </tr>
  </table>
 
@@ -43,8 +43,8 @@
     <td>Search 2</td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_02.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_01.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/search_02.png" width=216 height=465></td>
   </tr>
  </table>
 
@@ -61,9 +61,9 @@
     <td>Thiago Silva</td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/team_detail01.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/team_detail02.png" width=270 height=584></td>
-    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/player_detail01.png" width=270 height=584></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/team_detail01.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/team_detail02.png" width=216 height=465></td>
+    <td><img src="https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/player_detail01.png" width=216 height=465></td>
   </tr>
  </table>
 
