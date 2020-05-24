@@ -2,8 +2,8 @@ The folder structure of the project as well as examples of how to run it can be 
 
 # Roadmap
 
-* Features
 * Architecture
+* Features
 * Continuous Integration
 
 ## Architecture
