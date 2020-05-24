@@ -72,3 +72,12 @@
 These are the original hand-drawn mocks:
 
 ![iOS Mocks](https://raw.githubusercontent.com/uzh-footm/iOS/master/assets/github/design_mocks.png)
+
+## Implemented User Stories
+
+* As a user, I want to browse different FIFA teams.
+* As a user, I want to customize teams browsing by choosing a league/competition.
+* As a user, I want to filter between all of the FIFA players. (nationality, position, OVR)
+* As a user, I want to display detailed information about a Player.
+* As a user, I want to display detailed information about a Team.
+* As a user, I want to search for different teams and players by their name.
