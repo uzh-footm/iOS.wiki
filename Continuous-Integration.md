@@ -1,8 +1,9 @@
-Travis was chosen as the CI tool in this project. **Motivation** for this decision was the fact that I was already familiar with Gitlab CI and also there aren't that many macOS compatible CI tools out there :). 
+Travis was chosen as the CI tool in this project. **Motivation** for this decision was the fact that I was already familiar with Gitlab CI and also there aren't that many macOS compatible CI tools out there :). We've discussed using GitHub Actions, but the tool is fairly new compared to Travis so we didn't want to risk it.
 
-We needed a macOS CI because the build tool `xcodebuild` is only available on macOS.
+Also, a macOS image on the CI is needed because the application build tool `xcodebuild` is only available on macOS. This build tool is used for testing, screenshot generation and building.
 
-After a lot of trial and error (as can be seen by the large amount of closed pull_requests), our CI pipeline/stages are the following:
+## Stages
+After a lot of trial and error with Travis (as can be seen by the large amount of closed pull requests), the CI pipeline/stages are the following:
 
 1. **Test**: On a pull request that's targetting either `master` or the `develop` branch
   * This job pulls the latest commit from the branch it was called on. Then builds the app and runs the Unit and UITests.
