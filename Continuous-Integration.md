@@ -6,6 +6,7 @@ After a lot of trial and error (as can be seen by the large amount of closed pul
 
 1. **Test**: On a pull request that's targetting either `master` or the `develop` branch
   * This job pulls the latest commit from the branch it was called on. Then builds the app and runs the Unit and UITests.
+  * NOTE: This stage also contained Linting via SwiftLint, prior to testing. However, for some reason the builds were failing on Travis. Thus this linting is only done on the developers mac. Another option would be to use [Danger](https://danger.systems) as an additional check while doing a PullRequest.
 2. **Prepare new Release**: On a pull request that's targetting the `master` branch and the last commit message starts with 'Prepare release`
   * This job pulls the latest commit from the PR. 
   * Generates documentation.
